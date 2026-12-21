@@ -5,7 +5,7 @@ go 1.26.11
 require (
 	github.com/Jeffail/gabs/v2 v2.7.0
 	github.com/google/go-github/v62 v62.0.0
-	github.com/mailgun/mailgun-go/v5 v5.22.0
+	github.com/mailgun/mailgun-go/v5 v5.22.4
 	github.com/minio/minio-go v6.0.14+incompatible
 	github.com/repeale/fp-go v0.11.1
 	github.com/sethvargo/go-githubactions v1.4.0
